@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "sunrise" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Alina Zhu / Personal Website"
+title                    : "Alina Zhu"
 title_separator          : "-"
 name                     : &name "Alina Zhu"
 description              : &description "Physics and Math student at JHU"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -27,7 +27,7 @@ author:
   avatar           : "profile.png"
   name             : "Alina Zhu"
   pronouns         : # example: "she/her"  
-  bio              : "I am an undergraduate student studying Physics and Math at Johns Hopkins University."
+  bio              : "Undergraduate student studying Physics and Math at Johns Hopkins University."
   location         : "Baltimore, Maryland"
   employer         : "Johns Hopkins University"
   uri              : # URL
@@ -67,7 +67,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "alina-zhu-a11ba5307"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
