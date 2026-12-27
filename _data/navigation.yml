@@ -18,15 +18,12 @@ main:
   - title: "Projects"
     url: /portfolio/
 
-  - title: "Notes"
-    url: /notes/
-
   - title: "Publications"
     url: /publications/
 
-  - title: "Awards"
-    url: /awards/
-
   - title: "CV"
     url: /cv/
+
+  - title: "Notes"
+    url: /notes/
 
