@@ -1,4 +1,3 @@
-
 ---
 permalink: /
 title: "About Me"
@@ -8,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello, I'm Alina Zhu!
+# Hello, I'm Alina Zhu!
 
 I am an undergraduate student at Johns Hopkins University studying Physics and Mathematics, with interests in Astrophysics, Exoplanets, and Atomic, Molecular, and Optical (AMO) physics.
 
